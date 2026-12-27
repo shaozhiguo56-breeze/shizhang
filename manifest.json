@@ -1,0 +1,361 @@
+{
+  "commit": "6b47497c66b0875c54dec19998c9b456a2e98a15",
+  "files": [
+    {
+      "file": "android/app/build.gradle",
+      "before": "027283d67becb410f6bc0f27d1e2e74074d4f751e4717b4e3f320288afe08b17",
+      "after": "07653a16c6544ae7362da2357e477099678569c904f8387d1f62001ef34125c8"
+    },
+    {
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "before": "14a65627349886e8bca60eb7b73042e4523094ca9a200ee296c225f258fac9ca",
+      "after": "40784a2d9ced05e0d38d5047ffc52baf90efc1d68d6702ceecb7c9d2e8981c72"
+    },
+    {
+      "file": "android/app/src/main/assets/LICENSE-MIT.txt",
+      "before": null,
+      "after": "01c616e6851c8a1250d989b138580405cc9a6271136d20f0205c56a7c19736b3"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/LedgerLock.java",
+      "before": null,
+      "after": "1544c60c0abc823cd4bfe4587eda4d8652dd0cb09baef16401100beb87bb2283"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/MainActivity.java",
+      "before": "1c7806c3d5ebf379d2b2f76b7d42cfd528433d58741f05be2891eb1a6bad2f7b",
+      "after": "367310088429f202d7db27c5d1bbf7ab715b6f6ae311834be127af9c74e3be38"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/PrivacyLockPlugin.java",
+      "before": null,
+      "after": "2b21690cec931fa51aa6470949c5014533d9498cf44a5ad09482b5ee18a27518"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/CaptureCancelReceiver.java",
+      "before": "2258900aebb106f064116b71cd6a0614861eb96fbe425b2e929775262d3c1486",
+      "after": "efa416aadb77ff919f19bdfd9ada671e496ff0b53a6c25bb60c51d5ec75db6d2"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/CaptureHeartbeatReceiver.java",
+      "before": "b84df20a0c27ea89530cc16d06c6cbc3c9dd6839020cdd74588d1b0d0ba024c7",
+      "after": "3457048ac200e5f77e495780eb08ccc257ed4a419eb0faf0c27295c1de31a13a"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/CaptureOverlay.java",
+      "before": "0ece177d2ae014521561c14432b7ce4f64f894f70e1aef0bbce044770072e706",
+      "after": "55a65d9f66f44cd4c51edbf2ce5c61b2102224da5afda51c01f1e4b092086b91"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/CapturePlugin.java",
+      "before": "73480c5cf98318c242de22b79d82bcd5ce6bff8f5b8ef438808349703aec024c",
+      "after": "98dcb72b31d8f6418375eb176793be1c0715a739ea82ae0c2d24b04016f47a04"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/CaptureStore.java",
+      "before": "c955938c2ce59dcb8276b37b05888935fbfd99a5856e2fec31ea20f008c99a22",
+      "after": "f4157d5fe4041c50cc688329a39690b72c8173797786e7b9b749ca736506a34e"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/NoticeJudge.java",
+      "before": null,
+      "after": "3601786401add426a66b2a8e613ac2b4a920f29b2b9e6d3ffe1434841ee02131"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/PaymentBridge.java",
+      "before": null,
+      "after": "31eddb153e25b808bbd73023ad5bb35187adb873ad75110b42d8bb60487b5206"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/PaymentJudge.java",
+      "before": null,
+      "after": "1e77b81824d3ed3f08df228fb22c5e4d6939327c1e78fdb908b6dbb5d18c909c"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/PaymentMatch.java",
+      "before": null,
+      "after": "92091faf4f6e31a4f2c8adbca4e15354b1454a51d916eb84d5a8d90a4e09178b"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/PaymentNoticeService.java",
+      "before": null,
+      "after": "4d8cff89823a9d490fc8ce1c1551c5b1f299d15aa3591208df338bc4f98839fc"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/PaymentPageService.java",
+      "before": null,
+      "after": "323763104b0e26335d86516f6466a38395c36819bebc1886ebb792fc127d5b67"
+    },
+    {
+      "file": "android/app/src/main/java/com/shijinran/money/capture/ScreenshotWatchService.java",
+      "before": "7ade5f39212a3f2850e578965788d1a44716f1c2071a847750819b46d384d7ae",
+      "after": "e17190a9d2ed5433dba65d7c4e76422e70394380550786afa5c7a0bee70f460f"
+    },
+    {
+      "file": "android/app/src/main/res/drawable/ic_launcher_bg.xml",
+      "before": "611cf731f737acfbb00c64a333d797368b78317f69b72bade32561bc881627d0",
+      "after": "65c4983c4932d3052a7643f672118cb94c8fb21ad2ab9ca122b29d737f6a7ddb"
+    },
+    {
+      "file": "android/app/src/main/res/drawable/ic_notify.xml",
+      "before": null,
+      "after": "b737f1b65af3cd42294321a133c5e70576f8a30b0ff444198067a1bc1bf2ac23"
+    },
+    {
+      "file": "android/app/src/main/res/values/payment_page.xml",
+      "before": null,
+      "after": "62aa9c6b32960d852c12fc33e0771270dfe4cc05dc16a10294251f947d8950a3"
+    },
+    {
+      "file": "android/app/src/main/res/values/strings.xml",
+      "before": "5adbe2bf31190c78bd5c5c7da93abed0770cfe885e12173ce045a643fce83209",
+      "after": "76599cfa558baa7cb8f731599836868639ed4751c8d3d76be466a951bca692ed"
+    },
+    {
+      "file": "android/app/src/main/res/values/styles.xml",
+      "before": "c775185387d433d1ab05afb6662df5a77631d9ed1ac318277bddec921787bf35",
+      "after": "213cc82e25032ac35cc08e37f0aa25a3c674bb33f938b771fd734a0a102f63b7"
+    },
+    {
+      "file": "android/app/src/main/res/xml/shizhang_payment_service.xml",
+      "before": null,
+      "after": "08a41aebaaba3fdc0c6bac3bf5224d41e71ff7a644527bf61457c08cd68e23be"
+    },
+    {
+      "file": "android/app/src/main/res/xml/shortcuts.xml",
+      "before": "8acdf938213b91ef23cd0e04b42e162ebedc1e9a35faaebe8ce20a6d99c5502c",
+      "after": "ddb380ea096e0a97692e3cff113255f1ecbc5701ca283c13f36b7b9bf07e665e"
+    },
+    {
+      "file": "android/app/src/test/java/com/shijinran/money/capture/PaymentMatchTest.java",
+      "before": null,
+      "after": "bb214b03cb7b24f0f78cf6db6f7cf4e0af484a4a1bff2a5a26bed765f37d2793"
+    },
+    {
+      "file": "android/build.gradle",
+      "before": "ca7ff162710f5faff2a0f52dd67047b8c62a02869c9b3669c91b4d3c166afc40",
+      "after": "d6ca591dcf39d6ec3c835f346f2c462322a8110ad4933ced43084abd1d00e3e9"
+    },
+    {
+      "file": "capacitor.config.ts",
+      "before": "83e497b5ef2b629b0a3ae5984b060221993741ef4964b68c95b78f7c6301ddd6",
+      "after": "eac210179e15ee9cdf9bcebfcc11436b4164e22e89935ebfdca20887d9383fb8"
+    },
+    {
+      "file": "index.html",
+      "before": "745896915c6bbf0b10069a72251d7672b6168bd8474fd0afff99d9ea4384abb8",
+      "after": "ba0c9f93f11596e013bbdfccefb231b7e649d3afa03846f46fde415968486b76"
+    },
+    {
+      "file": "package-lock.json",
+      "before": "a40b4e6f9e4a4b41b38ee7056d4d4fa4efbf42972c2dd59a2d919ead2491c446",
+      "after": "7db451953dfdcba55f95bbb089bc53d1a0a6eb7b28f24521e2638765a680bd1f"
+    },
+    {
+      "file": "package.json",
+      "before": "36920d877d0a76106ab884a1138e6382a9de26c0b74b40cec2b706995e66450b",
+      "after": "93a10039c26a9a4b5a6f731a6081a4b4b888324f9d3334ff87d6bc58796f406c"
+    },
+    {
+      "file": "src/App.tsx",
+      "before": "7bd9e0d865a955bba4e22143bd577c0efb0158358d4b42f680b355ec2fa208bb",
+      "after": "ef29983e9eaf44a511f600970054397e5472fcbebf32016ec69abdf9f21f2b72"
+    },
+    {
+      "file": "src/data/auto.test.ts",
+      "before": "e5dd8a85d0cf1308fd1c3867405ac52cf0323e1cdddfb94c3cbe181de989e4ce",
+      "after": "b51da1ec2bf5970e1203b4e6cb364dff64cd8ea2d44e529c581043ae94f5a036"
+    },
+    {
+      "file": "src/data/auto.ts",
+      "before": "87caa3390c013dd69d9b4bf67ffb5a1760c2fe2039e85da1064093825056fa96",
+      "after": "655daaf80d7ba089a0384b57d9acbb0754089cc18068f24dbff4ed15778fe22e"
+    },
+    {
+      "file": "src/data/backup/apply.ts",
+      "before": "1bc3d1f56590a013b48962e31bbf7aabefb7e56acbaa0ff0ef40ffb00b48afc9",
+      "after": "87c5e0b9e2a54a8e0cdf12cc492b5fee783e7e9db22430b199bb2953f63bd25e"
+    },
+    {
+      "file": "src/data/backup/export.ts",
+      "before": "c6cdc4a5ea7067d0630c2d2de453331f4d4ba1bcd380fb41c8525841d78c5f12",
+      "after": "4a10ddc1abecca86308327dbfd236ca4fae2c7aeacbca2dce792f45df46ff213"
+    },
+    {
+      "file": "src/data/backup/format.ts",
+      "before": "275efc75b299d9fa9281d51f808299c71b62842b645eda5b2d95bec634237366",
+      "after": "b29e5e0043c0539267d3379c12c48b886a0893a3840a1af75bb6ef569531727b"
+    },
+    {
+      "file": "src/data/extraAccounts.test.ts",
+      "before": null,
+      "after": "376501b1d397c69952ff3a36f436908389675986a6a9c393a3683026c23d0712"
+    },
+    {
+      "file": "src/data/normalize.test.ts",
+      "before": "c33376e0c15aae2cdf11b52d6e84fcfa04580fff03ab6bd2b6ef627d8631f862",
+      "after": "175b9fb86e02b9ffa4e0318581c9ae5e49022d219625ba092ac758cc8e8b15c9"
+    },
+    {
+      "file": "src/data/normalize.ts",
+      "before": "d3ca29d0dccf71ed91bf12fd348d7d8e7a76b1cd3a092c4953f774bbc0dd58b1",
+      "after": "7e9c89925945cff2690c4e3f6cacf05a99581b5fc72ecc621f8458af901d4e72"
+    },
+    {
+      "file": "src/data/store.tsx",
+      "before": "0a69a55bc80e0ad95a42245cdef93d499f5ca10ae333e07e44d09701b44f54d4",
+      "after": "1a82a3425f97ef4c96c5716b36a23c28be778bea9eb960f384de3a727a1de401"
+    },
+    {
+      "file": "src/lib/backup.ts",
+      "before": "17a5f0b095a993c017ecdf41279872633fc001e4c7ecd2340c5f36b67c7ae493",
+      "after": "a9cafdcba99291c152550238b4bf9ccd741aa48f573b38fbe87bb4328c268d8a"
+    },
+    {
+      "file": "src/lib/capture/index.ts",
+      "before": "b78f5e7324705d6f1e98c633d1ebb66adff3712f01f30482c276e6c95f52b53f",
+      "after": "4d95326fb5888539d3b8a6d398fe3af8a3476e6beb04cf3f434dd0433cd45d19"
+    },
+    {
+      "file": "src/lib/capture/plugin.ts",
+      "before": "5b5fb8463086a57b8d27996761287bfd31df2a35389a83e09edbed1b95603355",
+      "after": "16e70088565b23625fe651469efffa126ca7e5da6d4207841a7913cc22b761a4"
+    },
+    {
+      "file": "src/lib/extraAccounts.ts",
+      "before": null,
+      "after": "a2f8a27c71bf2ef494bf4c21f41052de15ece6015bb11fc215858c6e124e074f"
+    },
+    {
+      "file": "src/lib/import/bill.test.ts",
+      "before": "aab59b514a755a8b02a08eab43498ea2a5880faf91d9647fb1d5ed392c2574ab",
+      "after": "0f2c2fd233ed1604ffb41eac6477dbf56fd047c40a7563568f20898d916bfcae"
+    },
+    {
+      "file": "src/lib/import/bill.ts",
+      "before": "962ad41d470ea52218f9a3b17f1cf877fe63add434f0ea60109f6ac98021fb54",
+      "after": "36c4b46c252b0bcc9a49ffdeff3b0b532673d6d7193ea5dfce2e8d995c07b2c4"
+    },
+    {
+      "file": "src/lib/import/export.ts",
+      "before": "7f2a40d19ba79986ac1f02774b9eb96d54af60d78162b56e74f89f9cb9171b2b",
+      "after": "53c6b05e123847629abb53a87bde70223a8908e419d02309903eed41ff948c9e"
+    },
+    {
+      "file": "src/lib/index.ts",
+      "before": "b4f6d80a9aa95cec6a407034c1a36210945b37df77b4bfe4c4807bbee635dd29",
+      "after": "2e6eab3f0695ba248ae8e8a3e8cbe92b0a33383314c6bf7ba96ae3565bac1be8"
+    },
+    {
+      "file": "src/lib/ocr/date.ts",
+      "before": "7641ae016890a47fc7a9205b1172b066ca0a0db67244d4ef6a018f0fe2418c04",
+      "after": "3ef438d405723ebb781b7158cc1ab7bf33607967c5fcf9e6df0b4b1929cf2668"
+    },
+    {
+      "file": "src/lib/ocr/parse.test.ts",
+      "before": "6836510e409d1744357088285148b50565e77cfbf558bedfcad6dc7d363d2266",
+      "after": "acb41dbc6c5472a8b44658d85f469076e731a7398a662a5870dd1d326763f2cf"
+    },
+    {
+      "file": "src/lib/privacyLock.ts",
+      "before": null,
+      "after": "d290484732f2dc1e70119217cd422538ffe4c1ce52737cea3f846d95e0868811"
+    },
+    {
+      "file": "src/lib/theme.ts",
+      "before": "6035c47e22702dc52c8f922441afb8c62f91db62b83f8213de4d413beed779cc",
+      "after": "4af056c0ee97e504e206f3532b1907abcb97f3c569627dd5c10eef921598b12f"
+    },
+    {
+      "file": "src/main.tsx",
+      "before": "beff1a85059086a9aac0b67a5e7caf5b21d54bdb2a77c82917f7db49533184a3",
+      "after": "a8421534d9b21a25a86a6f893dcb816882ca9c4a500798c5d6f7c5bf8272cafc"
+    },
+    {
+      "file": "src/pages/Accounts.tsx",
+      "before": null,
+      "after": "67eeaf0b76648dadf1d2893af2173fcc516d4a6d7a2d7e04775724c8b7aa45d1"
+    },
+    {
+      "file": "src/pages/Home.tsx",
+      "before": "4208f7b4e0c7d6c62a35c714d857bb460ae264be4861039401703d2f461d0dde",
+      "after": "d51f317605e8b33f5da6da11cf7613d2263eb310303317e511c0a3a705471f38"
+    },
+    {
+      "file": "src/pages/Me.tsx",
+      "before": "1f4d5cae28b5208c781144fb8ba0eecd1010dc9eb760d96d4a9c0b6242066050",
+      "after": "af1cba7a5bf305fd02c1af14f02300b34eabab417ba70edeb96c9682c8b5e712"
+    },
+    {
+      "file": "src/pages/Onboarding.tsx",
+      "before": "d8953c6ceb555766112259e921e24d00f0cb1535d33fe6dba6eb50e3af37cec1",
+      "after": "77284c67ba4e00c6979c8a839c9f2d44205ae690ca33fe29e5c07f11f22eddcb"
+    },
+    {
+      "file": "src/sheets/AddSheet.tsx",
+      "before": "ceac32a4affc752e97cb0035a36c44737ca1c6c04b2d3d3da7f1da8ddbe3f249",
+      "after": "62c822a3c62f183742db52e01adffc54d1373bf4afc76cf45919174f544478fc"
+    },
+    {
+      "file": "src/sheets/DataSheet.tsx",
+      "before": "7162ebbc630d9dff73d76724b9b7e80b034ae96191ce8d373636d495bbb64d4a",
+      "after": "f6773bcd2253ae04cb08a6bb892580ff29ec5c0e7953d31e6cd200ed1e8bae5b"
+    },
+    {
+      "file": "src/sheets/SuccessReceipt.tsx",
+      "before": "b12cc0e16b92ff4bf73a2f073e22a0dacc99b1c51898e6b01a7f1c081c98048a",
+      "after": "39849591d6a5b09ffa025b6ee2b52725f595a0ab9e2ea7d0cb53a61f3095df8e"
+    },
+    {
+      "file": "src/sheets/TxDetailSheet.tsx",
+      "before": "55b65a929b07109026a24e52421e68dd504db21be48d6a70b4863f4e28c5c271",
+      "after": "a6230c5f6019b8d790b7ffb01d9de1f86cd749beaf4051cfa15d12a67389e47f"
+    },
+    {
+      "file": "src/styles/accounts.css",
+      "before": null,
+      "after": "3d5e59647ceaa5c6520ee6c4c38a2441c995557095bbfc779fa58a1fc9fcbd5b"
+    },
+    {
+      "file": "src/styles/shizhang.css",
+      "before": null,
+      "after": "3d11fc35dd5a6bc09df73a05e4224b0574d75461ec265b3bda14042852a9d4d0"
+    },
+    {
+      "file": "src/types.ts",
+      "before": "e9689dc64e0459f3f0100a605d93840c4986afdcef325a5eadfaf8c9ec98f05b",
+      "after": "67ed5905c312db59473fb29a747fb17277dd94d0c20587515b8d6952ce7051d2"
+    },
+    {
+      "file": "src/ui/LaunchScreen.tsx",
+      "before": "b59819d3b8828715fc655fa1a0047010a219e2bdaae9673abff490f9f0293ecd",
+      "after": "3243960d9b5d9bc5a782c9c4bf54e0e6fb331451204a677185e10db53f493355"
+    },
+    {
+      "file": "src/ui/Seal.tsx",
+      "before": "4e7033e133510c3e25d12c63cd91446da199670b921aa5364fbe6948cee9e775",
+      "after": "d048a1be3c61770e8f34a0e0f3d777f73cdbf2d3daaa3be8c2273af2512c0ed6"
+    },
+    {
+      "file": "src/ui/TxRow.tsx",
+      "before": "f23108b1f5190ed16d66f9bb5f020556fef3b07e5e1a63ed12aeb7e4ba9b26c8",
+      "after": "9563e24636848d375e210f6a5702b9be88a0c4cb9cf57d82cdbcdc4ef2c42ec6"
+    },
+    {
+      "file": "src/ui/index.ts",
+      "before": "98ae5e676d994fcad00380c7dc57f3a07c4dfa17965342a5453c656c3d5375ba",
+      "after": "cfa20f2279f0a3df9b470373b12896ce9b813b9b701e2dd614a2d9089c399b64"
+    },
+    {
+      "file": "tools/NoticeJudgeTest.java",
+      "before": null,
+      "after": "40de739216502c3b64f0511df55d350886ccc835fddff95476e79f104eb04667"
+    },
+    {
+      "file": "tools/PaymentJudgeTest.java",
+      "before": null,
+      "after": "3ecbf9d9311cf6a2c59aa5ec452f9cf18e3cb887ab35b2311f2f11f6e09396e0"
+    }
+  ],
+  "patchSha256": "24253914c1aac3830bc4bafc52ef005238d0ec91c97f4c63b98421cc1a823eac"
+}

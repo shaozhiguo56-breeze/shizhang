@@ -1,0 +1,2 @@
+* text=auto eol=lf
+*.patch.in text eol=lf -whitespace
